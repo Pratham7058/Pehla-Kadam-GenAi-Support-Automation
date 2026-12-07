@@ -1,0 +1,201 @@
+message_id,intent,reason
+M001,price_question,User asks price of spoken English
+M002,job_guarantee_question,Inquiry about placement guarantee
+M003,price_question,"Asks about student discount, which falls under price/discount"
+M004,stop_messages,Requests to stop receiving messages
+M005,certificate_not_received,Wants to know when certificate will be received after test
+M006,login_issue,OTP not received for login
+M007,stop_messages,Requests to stop messages
+M008,price_question,Asks about student discount
+M009,stop_messages,Asks to stop sending messages
+M010,payment_failed,Money deducted but course not accessible
+M011,login_issue,OTP not arriving for login
+M012,refund_request,Asks about refund process
+M013,certificate_not_received,Certificate PDF not received after test
+M014,login_issue,OTP not arriving for login
+M015,stop_messages,Requests to unsubscribe/stop messages
+M016,refund_request,Requests order cancellation and money return
+M017,payment_failed,"Transaction failed twice, money taken"
+M018,payment_failed,Payment failed but amount debited
+M019,login_issue,Logged out immediately after login
+M020,price_question,Inquires about discount code
+M021,price_question,User asks why the Data Analytics course is expensive
+M022,job_guarantee_question,User asks if companies will contact after certificate
+M023,refund_request,User requests a refund for an accidental purchase
+M024,price_question,User inquires about EMI option for a course
+M025,price_question,User asks for a discount code
+M026,certificate_not_received,User reports not receiving the certificate PDF
+M027,price_question,User asks about a student discount
+M028,stop_messages,User requests to stop messages
+M029,stop_messages,User requests to stop receiving messages
+M030,payment_failed,Transaction failed and money was deducted
+M031,course_access,User cannot locate the purchased course
+M032,login_issue,OTP not received for login
+M033,job_guarantee_question,User asks if internship will be provided after the course
+M034,price_question,User asks for the price of spoken English course
+M035,price_question,User asks for a discount code
+M036,price_question,User asks for the price of spoken English course
+M037,login_issue,OTP not arriving for login
+M038,certificate_not_received,User cannot find the certificate after completing modules
+M039,login_issue,Login fails with 'user not found' message
+M040,refund_request,User requests order cancellation and money return
+M041,login_issue,"User cannot reset password, login problem"
+M042,course_access,"Videos are not loading, access issue"
+M043,stop_messages,User asks to stop messages
+M044,stop_messages,User requests to stop messages
+M045,login_issue,Login fails with user not found
+M046,job_guarantee_question,Inquiry about 100% job guarantee
+M047,price_question,Asks about student discount price
+M048,refund_request,Requests refund process details
+M049,certificate_not_received,Certificate download link not working
+M050,job_guarantee_question,Asks if companies will contact after certificate (job placement)
+M051,stop_messages,User asks to stop messages
+M052,login_issue,Login loop on phone
+M053,payment_failed,Payment failed and money debited
+M054,refund_request,Wants order cancelled and money returned
+M055,payment_failed,Payment failed but money deducted
+M056,job_guarantee_question,Asks about placement guarantee
+M057,certificate_not_received,Certificate not received after completing modules
+M058,stop_messages,User requests removal of number
+M059,refund_request,Requests refund due to accidental purchase
+M060,refund_request,Requests refund due to accidental purchase
+M061,course_access,Module locked after payment indicates access issue
+M062,price_question,Asks about EMI option for a course
+M063,certificate_not_received,Certificate download link not working
+M064,stop_messages,Requests to remove number
+M065,price_question,Inquires price of spoken English course
+M066,job_guarantee_question,Asks about placement guarantee
+M067,job_guarantee_question,Asks about internship after course
+M068,refund_request,Requests a refund due to accidental purchase
+M069,price_question,"Asks about student discount, a pricing query"
+M070,stop_messages,Requests to remove number
+M071,payment_failed,Transaction failed and amount deducted without access
+M072,price_question,"Asks about student discount, a pricing query"
+M073,login_issue,Login loop problem on phone
+M074,stop_messages,Explicit request to stop messages
+M075,price_question,"Inquires about discount code, a pricing query"
+M076,certificate_not_received,Wants certificate after passing test
+M077,price_question,"Asks about discount code, a pricing query"
+M078,login_issue,OTP not received for login
+M079,stop_messages,Wants to stop receiving messages
+M080,payment_failed,Payment deducted but no access to course
+M081,stop_messages,User asks to stop messages
+M082,job_guarantee_question,Asks if a job will be gotten after the course
+M083,stop_messages,Requests removal of number
+M084,certificate_not_received,Certificate download link not working
+M085,payment_failed,Payment shows pending after paying
+M086,certificate_not_received,Certificate PDF never received after final test
+M087,price_question,Inquires why the course is expensive
+M088,price_question,Asks for price of spoken English course
+M089,course_access,Module locked despite payment
+M090,login_issue,User experiencing login loop on phone
+M091,course_access,Module locked despite payment
+M092,job_guarantee_question,Asks about 100% job guarantee
+M093,certificate_not_received,Certificate missing after completing modules
+M094,stop_messages,Requests to stop receiving messages
+M095,course_access,Course not opening in app
+M096,stop_messages,Unsubscribe request
+M097,refund_request,Wants refund for mistaken purchase
+M098,refund_request,Wants refund for mistaken purchase
+M099,certificate_not_received,Certificate missing after completing modules
+M100,login_issue,Login loop on phone
+M101,stop_messages,User asks to unsubscribe
+M102,price_question,Inquiry about student discount
+M103,certificate_not_received,Certificate not received after completing course
+M104,certificate_not_received,User asks when certificate will be given
+M105,stop_messages,Request to remove number
+M106,login_issue,OTP not received for login
+M107,refund_request,User wants a refund for a mistaken purchase
+M108,price_question,Question about high price of a course
+M109,certificate_not_received,Certificate PDF never arrived
+M110,stop_messages,User asks to stop messages
+M111,certificate_not_received,Certificate download link not working
+M112,refund_request,User requests refund for mistaken purchase
+M113,course_access,Module locked despite payment
+M114,refund_request,User wants refund because course not useful
+M115,job_guarantee_question,Asks if companies will call after certificate
+M116,refund_request,User wants order cancelled and money returned
+M117,payment_failed,Payment shows pending after paying
+M118,certificate_not_received,Certificate PDF never arrived
+M119,refund_request,User requests refund for mistaken purchase
+M120,certificate_not_received,User asks when certificate will be provided
+M121,refund_request,User asks to cancel order and get money back
+M122,certificate_not_received,User completed course but did not receive certificate
+M123,job_guarantee_question,User asks if companies will call after certificate (placement guarantee)
+M124,price_question,User asks for price of spoken English course
+M125,certificate_not_received,User completed course but certificate not received
+M126,refund_request,User requests order cancellation and refund
+M127,refund_request,User requests a refund for a mistaken purchase
+M128,certificate_not_received,User reports certificate download link not working
+M129,price_question,User asks for price of spoken English course
+M130,refund_request,User asks about refund process for recent purchase
+M131,job_guarantee_question,User asks about placement guarantee
+M132,price_question,User asks why Data Analytics course is expensive
+M133,payment_failed,Payment failed but money was debited
+M134,price_question,User asks for price of spoken English course
+M135,price_question,User asks why Data Analytics course is expensive
+M136,stop_messages,User requests removal of their number
+M137,payment_failed,Payment deducted but access not received
+M138,price_question,User asks why Data Analytics course is expensive
+M139,price_question,User asks why Data Analytics course is expensive
+M140,refund_request,User asks about refund process for recent purchase
+M141,login_issue,"User cannot reset password, a login problem"
+M142,login_issue,OTP not received for login
+M143,price_question,Asks for price of spoken English
+M144,course_access,"Audio missing in a lesson, a content access issue"
+M145,stop_messages,User requests to stop messages
+M146,job_guarantee_question,Inquires about internship/job after course
+M147,course_access,"Module locked despite payment, access issue"
+M148,price_question,Asks for price of spoken English
+M149,login_issue,OTP not arriving for login
+M150,course_access,"Course not opening in app, access issue"
+M151,stop_messages,User asks not to receive messages
+M152,payment_failed,Money deducted but course not opened
+M153,course_access,"Course not opening in app, access issue"
+M154,price_question,Asks for price of spoken English
+M155,price_question,"Asks about student discount, a pricing query"
+M156,certificate_not_received,User cannot find their certificate
+M157,payment_failed,Payment failed and money was debited
+M158,stop_messages,User requests no more messages
+M159,job_guarantee_question,Asks if job will be provided after course
+M160,payment_failed,Money deducted but course not opened
+M161,refund_request,User asks to cancel order and get money back
+M162,refund_request,User requests a refund due to accidental purchase
+M163,job_guarantee_question,Asks if a job will be obtained after the course
+M164,login_issue,"Cannot login, user not found error"
+M165,login_issue,"Cannot login, user not found error"
+M166,payment_failed,Payment failed but money was debited
+M167,refund_request,"Accidental purchase, wants a refund"
+M168,job_guarantee_question,Asks about internship after the course
+M169,certificate_not_received,Certificate PDF not received after final test
+M170,refund_request,Requests refund because course not useful
+M171,login_issue,Forgot password and not receiving reset email
+M172,stop_messages,User asks to stop receiving messages
+M173,login_issue,Forgot password and not receiving reset email
+M174,payment_failed,Payment deducted via UPI but no access received
+M175,login_issue,"Cannot login, user not found error"
+M176,job_guarantee_question,Asks about internship after the course
+M177,course_access,Module locked despite payment
+M178,stop_messages,User asks to stop messages
+M179,stop_messages,Explicit stop request
+M180,stop_messages,Explicit stop request
+M181,stop_messages,User asks to stop receiving messages
+M182,job_guarantee_question,Asks about placement guarantee
+M183,job_guarantee_question,Requests confirmation of 100% job guarantee
+M184,job_guarantee_question,Inquires about internship after the course
+M185,course_access,Course not opening in app
+M186,login_issue,Login problem: user not found
+M187,refund_request,Requests a refund for accidental purchase
+M188,login_issue,App logs out immediately after login
+M189,course_access,Audio missing in a lesson
+M190,course_access,Cannot find purchased course in app
+M191,job_guarantee_question,Asks if a job will be provided after the course
+M192,course_access,Course not opening in app again
+M193,stop_messages,User asks to stop messages
+M194,stop_messages,Explicit stop request
+M195,payment_failed,Payment shows pending despite payment made
+M196,certificate_not_received,Wants to know when certificate will be received
+M197,price_question,Asks about discount code
+M198,payment_failed,Payment failed but money was debited
+M199,stop_messages,Wants to unsubscribe
+M200,job_guarantee_question,Asks if companies will call after certificate

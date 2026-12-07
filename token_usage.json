@@ -1,0 +1,10 @@
+{
+    "classification": {
+        "input_tokens": 8655,
+        "output_tokens": 6242
+    },
+    "reply_generation": {
+        "input_tokens": 1652,
+        "output_tokens": 1622
+    }
+}

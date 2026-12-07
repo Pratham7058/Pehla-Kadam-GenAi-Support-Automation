@@ -1,0 +1,11 @@
+message_id,intent,draft_reply
+M001,price_question,Spoken English ka price Rs 249 per course hai. Agar aapko koi aur detail chahiye ho to batayein.
+M002,job_guarantee_question,"Hum placement guarantee nahi dete. Course aapko relevant skills, certificate aur practice material provide karta hai."
+M004,stop_messages,You have been unsubscribed and will no longer receive messages.
+M005,certificate_not_received,Final test pass karne ke 24 ghante ke andar certificate issue ho jata hai. Agar aapka naam correct karwana ho to 48 ghante lagenge.
+M006,login_issue,OTP na aane par aap apne registered mobile number ko dobara check karein ya thodi der baad try karein.
+M010,payment_failed,Paisa kat gaya hai lekin course khula nahi hai. Auto-reversal 5‑7 working days me hoti hai. Kripya UPI transaction ID share karein agar aapke paas ho.
+M012,refund_request,Refund ke liye aapka purchase 7 din ke andar hai. Kripya batayein ki aapne kitna content dekha hai (30% se kam?) taki hum aapko aage guide kar sake.
+M024,price_question,"Data Analytics Pro ka price Rs 1,499 hai. EMI ka option abhi available nahi hai."
+M061,course_access,Module 3 lock hone ki wajah check karne ke liye hume aapka payment confirmation receipt chahiye. Kripya woh share karein.
+M097,refund_request,Aapne kal purchase kiya hai. Agar aapne 30% se kam content dekha hai to aap eligible hai full refund ke liye. Kripya batayein ki aapne kitna dekha.

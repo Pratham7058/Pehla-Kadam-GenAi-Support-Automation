@@ -4,7 +4,7 @@
         "output_tokens": 6242
     },
     "reply_generation": {
-        "input_tokens": 1652,
-        "output_tokens": 1622
+        "input_tokens": 11963,
+        "output_tokens": 12243
     }
 }
